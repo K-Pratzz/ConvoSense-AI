@@ -1,0 +1,9 @@
+streamlit
+optuna
+scikit-learn
+scipy
+numpy
+pandas
+matplotlib
+seaborn
+streamlit
